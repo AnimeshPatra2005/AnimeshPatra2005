@@ -41,5 +41,5 @@
 **[Truth Engine v1](https://github.com/AnimeshPatra2005/truth_engine_v1)**  
 An AI-powered application leveraging LLMs to analyze and verify information. Built with Python, featuring advanced prompt engineering and agentic workflows to validate claims intelligently.
 
-**[Alzheimer's & Dementia Diagnosis](https://github.com/AnimeshPatra2005/Alzheimer_Dementia_Diagnosis)**  
+**[MemoCare](https://github.com/AnimeshPatra2005/Memocare_)**  
 A tool designed for the early detection of Alzheimer's and Dementia using machine learning classification, providing rapid and accessible screening functionality. 
