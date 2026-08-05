@@ -43,3 +43,21 @@ An AI-powered application leveraging LLMs to analyze and verify information. Bui
 
 **[MemoCare](https://github.com/AnimeshPatra2005/Memocare_)**  
 A tool designed for the early detection of Alzheimer's and Dementia using machine learning classification, providing rapid and accessible screening functionality. 
+
+**[Multimodal-Fashion-Context-Retrieval](https://github.com/AnimeshPatra2005/Multimodal-Fashion-Context-Retrieval)**  
+This project is an intelligent multimodal search engine that retrieves specific fashion images based on natural language descriptions, understanding not just the garments worn, but also the surrounding environment and vibe. 
+
+**[CodeReuse](https://github.com/AnimeshPatra2005/CodeReuse)**  
+An AI-powered code generation system that prevents code duplication by enforcing deterministic reuse of existing project functions through AST analysis, vector similarity search, and structural verification.
+
+### 🚀 Open Source Contributions
+
+**[Sktime](https://github.com/AnimeshPatra2005/sktime)**  
+sktime is an open-source Python library providing a unified, scikit-learn–compatible framework for time series machine learning tasks such as forecasting, classification, clustering, and anomaly detection.
+
+**[Sktime-MCP](https://github.com/AnimeshPatra2005/sktime-mcp)**  
+sktime-mcp is a Model Context Protocol (MCP) server that exposes sktime's native registry and estimators to LLMs, enabling them to programmatically discover, validate, compose, and execute time series machine learning workflows.
+
+**[Ai on Demand](https://github.com/AnimeshPatra2005/aiondemand)**  
+aiondemand is a Python SDK for programmatically interacting with the AI on Demand (AIOD) metadata catalogue to search, fetch, and manage AI resources like datasets, publications, and models.
+
